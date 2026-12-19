@@ -14,7 +14,7 @@ Resources:
       PackageType: Image
       MemorySize: 512
       Timeout: 60
-      Architectures: [x86_64]
+      Architectures: [arm64]
       Environment:
         Variables:
           ROUTER_STRATEGY: rules
